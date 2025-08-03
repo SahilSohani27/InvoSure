@@ -1,6 +1,6 @@
-# Invosure — AI-powered Invoice Validator 🧾⚡
+# InvoSure — A smart GST Invoice Validator 🧾⚡
 
-Invosure is an intelligent document validation system that automates invoice verification using OCR, LLM-powered field extraction, and GST portal integration. Designed for reliability, speed, and real-world compliance needs, Invosure streamlines the verification of vendors and tax-related fields from scanned invoices.
+InvoSure is an intelligent document validation system that automates invoice verification using OCR, LLM-powered field extraction, and GST portal integration. Designed for reliability, speed, and real-world compliance needs, Invosure streamlines the verification of vendors and tax-related fields from scanned invoices.
 
 ## 🚀 Features
 
